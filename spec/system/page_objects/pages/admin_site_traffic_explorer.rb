@@ -28,6 +28,26 @@ module PageObjects
         self
       end
 
+      def record_chart_text
+        page.driver.with_playwright_page do |playwright_page|
+          playwright_page.add_init_script(script: <<~JS)
+              window.__siteTrafficChartText = [];
+              const originalFillText = CanvasRenderingContext2D.prototype.fillText;
+              CanvasRenderingContext2D.prototype.fillText = function (text, ...args) {
+                if (this.canvas.closest(".admin-report-stacked-chart")) {
+                  window.__siteTrafficChartText.push(String(text));
+                }
+                return originalFillText.call(this, text, ...args);
+              };
+            JS
+        end
+        self
+      end
+
+      def chart_text
+        page.evaluate_script("window.__siteTrafficChartText || []")
+      end
+
       def go_back
         page.go_back
         self

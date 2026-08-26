@@ -99,6 +99,33 @@ RSpec.describe "Admin Dashboard Redesign | Site Traffic Explorer" do
     expect(traffic).to have_metric(label: "Average session duration", value: "10s")
   end
 
+  it "lets an admin read localized chart dates without shifting UTC date buckets",
+     time: Time.zone.local(2026, 5, 14, 12, 0, 0),
+     timezone: "America/Los_Angeles" do
+    sign_in(admin)
+    traffic.record_chart_text
+
+    {
+      "2026-05-01 12:00:00" => 3,
+      "2026-05-02 12:00:00" => 6,
+      "2026-05-03 12:00:00" => 4,
+    }.each do |created_at, count|
+      count.times do |index|
+        Fabricate(
+          :browser_pageview_event,
+          url: "/example-traffic-#{created_at.to_date}-#{index}",
+          session_id: "example-session-#{created_at.to_date}-#{index}",
+          source: BrowserPageviewEvent::SOURCE_BEACON,
+          created_at:,
+        )
+      end
+    end
+
+    traffic.visit(start_date: "2026-05-01", end_date: "2026-05-03")
+
+    try_until_success { expect(traffic.chart_text).to include("May 1", "May 2", "May 3") }
+  end
+
   it "lets an admin investigate traffic with dates and filters",
      time: Time.zone.local(2026, 5, 14, 12, 0, 0) do
     sign_in(admin)
