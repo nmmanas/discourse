@@ -247,7 +247,6 @@ sk:
       read_post:
         unknown_post: "príspevok"
       agents:
-        default_llm_required: "Predvolený model LLM sa vyžaduje pred povolením funkcie Chat"
         cannot_have_duplicate_tools: "Nemôže mať duplicitné nástroje"
         github_helper:
           name: "Pomocník GitHub"

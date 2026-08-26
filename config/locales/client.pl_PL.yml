@@ -596,7 +596,7 @@ pl_PL:
       dismiss: "Odrzuć konfigurację"
       select_theme:
         title: "Dostosuj swoją witrynę"
-        description: "Wybierz kolory, czcionki i stronę główną."
+        description: "Wybierz kolory, czcionki i układ swojej witryny."
         action: "Zobacz opcje"
         completed: "Zmień opcje"
         show_light_screenshot: "Pokaż jasny zrzut ekranu"
@@ -632,7 +632,7 @@ pl_PL:
             body: "Podziel się swoim ulubionym jedzeniem ze społecznością! Zacznę: uwielbiam pizzę, szczególnie z dodatkowym serem i pepperoni."
     design_wizard:
       title: "Dostosuj swoją witrynę"
-      subtitle: "Wybierz kolory, czcionki i stronę główną."
+      subtitle: "Wybierz kolory, czcionki i układ swojej witryny."
       step_label: "Przejdź do kroku %{index}"
       save: "Zapisz i zakończ"
       back: "Wstecz"
@@ -642,8 +642,11 @@ pl_PL:
         colors: "Domyślny kolor"
         fonts: "Czcionki"
         homepage: "Strona główna"
+        welcome_banner: "Baner powitalny"
+        search: "Szukaj"
       theme:
         selected: "Wybrany"
+        applying: "Zastosowanie…"
         custom_theme_notice: "Twoja witryna używa obecnie motywu %{name} jako domyślnego. Wybierz motyw poniżej, aby go podejrzeć. Zapisanie spowoduje zastąpienie obecnego motywu."
       colors:
         light: "Jasny"
@@ -668,6 +671,21 @@ pl_PL:
           boxes: "Pola"
           with_topics: "Kategorie z tematami"
           only: "Tylko kategorie"
+      welcome_banner:
+        enable: "Pokaż baner powitalny"
+        enable_description: "Przywitaj odwiedzających, podając nazwę swojej witryny i pole wyszukiwania"
+        location: "Lokalizacja banera"
+        locations:
+          below_site_header: "Poniżej nagłówka witryny"
+          above_topic_content: "Nad listą tematów"
+      search:
+        experiences:
+          search_icon:
+            title: "Ikona wyszukiwania"
+            description: "Lupa w nagłówku otwierająca wyszukiwanie."
+          search_field:
+            title: "Pole wyszukiwania"
+            description: "Pełne pole wyszukiwania w nagłówku, zawsze widoczne."
     about:
       edit: "Edytuj tę stronę"
       simple_title: "O stronie"
@@ -1058,6 +1076,7 @@ pl_PL:
       deleted_post: "(wpis usunięty)"
       deleted_user: "(użytkownik usunięty)"
       user:
+        avatar: "Awatar po oflagowaniu"
         bio: "Biografia"
         website: "Stronie internetowej"
         username: "Nazwa użytkownika"
@@ -5089,7 +5108,7 @@ pl_PL:
       reply_as_new_private_message: "Odpowiedź w nowej wiadomości do tego samego odbiorcy"
       continue_discussion: "Kontynuując dyskusję z %{postLink}:"
       follow_quote: "idź do cytowanego wpisu"
-      show_full: "Pokaż pełny wpis"
+      show_more: "Pokaż więcej…"
       show_hidden: "Wyświetl ignorowaną treść."
       deleted_by_author_simple: "(post usunięty przez autora)"
       collapse: "zawalić się"
@@ -7866,6 +7885,30 @@ pl_PL:
                 no_match_tooltip: "Terminy wyszukiwania mające współczynnik klikalności (CTR) wynoszący 0%."
                 poor_match: "Słabe dopasowanie"
                 poor_match_tooltip: "Hasła wyszukiwania ze współczynnikiem klikalności (CTR) wynoszącym od 1 do 20%."
+          system:
+            title: "System"
+            storage: "Pamięć"
+            status: "Status"
+            fetch_error: "Nie udało się załadować informacji o systemie. Spróbuj odświeżyć stronę."
+            commits:
+              one: "+%{count} zatwierdzenie"
+              few: "+%{count} zatwierdzenia"
+              many: "+%{count} zatwierdzeń"
+              other: "+%{count} zatwierdzeń"
+            view_on_github: "Zobacz na GitHubie"
+            update_check_failed: "Sprawdzenie aktualizacji nie powiodło się — upewnij się, że Sidekiq jest uruchomiony."
+            update_available: "Dostępna aktualizacja: %{version}"
+            space_free: "%{size} wolnego"
+            backups_size:
+              one: "%{size} kopia zapasowa (%{count})"
+              few: "%{size} kopie zapasowe (%{count})"
+              many: "%{size} kopii zapasowych (%{count})"
+              other: "%{size} kopii zapasowych (%{count})"
+            uploads_size: "%{size} przesłań"
+            latest_backup: "Najnowsza kopia zapasowa %{date}"
+            manage_backups: "Zarządzaj kopiami zapasowymi"
+            discourse_updated: "Discourse zaktualizowano"
+            dashboard_updated: "Panel zaktualizowano"
         reports_section:
           header_action: "Zarządzaj"
           description: "Przypinaj standardowe raporty lub zapytania Eksploratora danych, aby śledzić kwestie istotne dla Twojej społeczności."
@@ -9417,6 +9460,7 @@ pl_PL:
             change_name: "zmień nazwe"
             topic_timestamps_changed: "zmieniono znaczniki czasowe wątku"
             approve_user: "zatwierdzony użytkownik"
+            removed_avatar: "usunięto awatar"
             web_hook_create: "utwórz webhooka"
             web_hook_update: "zaktualizuj webhooka"
             web_hook_destroy: "zniszcz webhooka"

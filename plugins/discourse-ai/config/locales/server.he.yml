@@ -276,7 +276,6 @@ he:
       read_post:
         unknown_post: "פרסום"
       agents:
-        default_llm_required: "ברירת מחדל של מודל שפה הגדול נחוצה בטרם הפעלת הצ׳אט"
         cannot_have_duplicate_tools: "לא יכולים להיות כלים כפולים"
         github_helper:
           name: "מסייע GitHub"

@@ -511,6 +511,8 @@ nl:
         theme: "Thema"
         fonts: "Lettertypen"
         homepage: "Startpagina"
+        welcome_banner: "Welkomstbanner"
+        search: "Zoeken"
       theme:
         selected: "Geselecteerd"
       colors:
@@ -4248,7 +4250,6 @@ nl:
       reply_as_new_private_message: "Antwoorden als nieuw bericht aan dezelfde ontvangers"
       continue_discussion: "Doorgaan met de discussie van %{postLink}:"
       follow_quote: "naar het geciteerde bericht"
-      show_full: "Volledige bericht weergeven"
       show_hidden: "Genegeerde inhoud weergeven."
       deleted_by_author_simple: "(bericht verwijderd door auteur)"
       collapse: "samenvouwen"
@@ -6428,6 +6429,11 @@ nl:
             table:
               searches: "Zoekopdrachten"
               status: "Status"
+          system:
+            title: "Systeem"
+            status: "Status"
+            discourse_updated: "Discourse bijgewerkt"
+            dashboard_updated: "Dashboard bijgewerkt"
         reports_section:
           header_action: "Beheren"
           no_data: "Geen gegevens om weer te geven"

@@ -45,6 +45,7 @@ fr:
         flagged_post: |
           %{score_reason}
           %{response}
+        flagged_post_response: "Réponse du modèle : %{llm_response}"
         notify_author_pm:
           subject: "Votre publication a été temporairement retirée pour vérification"
           body: |
@@ -414,7 +415,6 @@ fr:
         failed: "Impossible d'exécuter l'action : %{error}"
         unexpected_error: "une erreur inattendue s'est produite"
       agents:
-        default_llm_required: "Le modèle LLM par défaut est requis avant d'activer la messagerie instantanée"
         cannot_delete_system_agent: "Les agents système ne peuvent pas être supprimés. Désactivez-les à la place."
         cannot_edit_system_agent: "Les agents système peuvent uniquement être renommés. Vous ne pouvez pas modifier leurs outils ni leur instruction système. Désactivez-les et créez-en une copie à la place."
         cannot_have_duplicate_tools: "Impossible d'avoir des outils en double"
@@ -1038,7 +1038,6 @@ fr:
       no_user_specified: Le nom d'utilisateur ou le paramètre user_unique_id est obligatoire. Veuillez le préciser.
       user_not_found: L'utilisateur spécifié n'existe pas. Vérifiez le paramètre du nom d'utilisateur.
       agent_disabled: "L'agent spécifié est désactivé. Vérifiez les paramètres agent_name ou agent_id (anciennement : persona_name ou persona_id)."
-      no_default_llm: L'agent doit avoir un default_llm défini.
       user_not_allowed: L'utilisateur n'est pas autorisé à participer au sujet.
       invalid_stream_resume_token: Le resume_token n'est pas valide ou a expiré.
       no_tool_results_specified: Le paramètre tool_results est requis lors de la reprise d'un flux.

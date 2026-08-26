@@ -442,6 +442,7 @@ pt:
       sections:
         theme: "Tema"
         homepage: "Página de início"
+        search: "Procurar"
       colors:
         light: "Claro"
         dark: "Escuro"
@@ -3693,7 +3694,6 @@ pt:
       reply_as_new_private_message: "Responda como uma nova mensagem aos mesmos destinatários"
       continue_discussion: "Continuar a discussão de %{postLink}:"
       follow_quote: "ir para a publicação citada"
-      show_full: "Mostrar Mensagem Completa"
       show_hidden: "Veja o conteúdo ignorado."
       deleted_by_author_simple: "(postagem excluída pelo autor)"
       collapse: "colapsar"
@@ -4909,6 +4909,11 @@ pt:
             table:
               searches: "Pesquisas"
               status: "Estado"
+          system:
+            title: "Sistema"
+            status: "Estado"
+            discourse_updated: "Discourse atualizado"
+            dashboard_updated: "Painel atualizado"
         reports_section:
           header_action: "Gerir"
           no_data: "Sem dados para exibir"

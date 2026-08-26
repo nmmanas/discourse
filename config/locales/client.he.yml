@@ -577,6 +577,8 @@ he:
         theme: "תמה"
         fonts: "גופנים"
         homepage: "דף הבית"
+        welcome_banner: "כרזת קבלת פנים"
+        search: "חיפוש"
       theme:
         selected: "נבחרים"
       colors:
@@ -4537,7 +4539,6 @@ he:
       reply_as_new_private_message: "תגובה כהודעה חדשה לאותם נמענים"
       continue_discussion: "ממשיך את הדיון מ %{postLink}:"
       follow_quote: "מעבר לפוסט המצוטט"
-      show_full: "הצגת פוסט מלא"
       show_hidden: "צפייה בתוכן שמיועד להתעלמות."
       deleted_by_author_simple: "(הפוסט נמחק על ידי הכותב)"
       collapse: "צמצום"
@@ -6796,6 +6797,11 @@ he:
             table:
               searches: "חיפושים"
               status: "מצב"
+          system:
+            title: "מערכת"
+            status: "מצב"
+            discourse_updated: "עדכון Discourse"
+            dashboard_updated: "עדכון לוח המחוונים"
         reports_section:
           header_action: "ניהול"
           no_data: "אין נתונים להצגה"

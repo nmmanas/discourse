@@ -511,6 +511,8 @@ es:
         theme: "Tema"
         fonts: "Tipos de letra"
         homepage: "Página de inicio"
+        welcome_banner: "Banner de bienvenida"
+        search: "Buscar"
       theme:
         selected: "Seleccionado"
       colors:
@@ -4204,7 +4206,6 @@ es:
       reply_as_new_private_message: "Responder como mensaje nuevo a los mismos destinatarios"
       continue_discussion: "Continuando la discusión desde %{postLink}:"
       follow_quote: "ir a la publicación citada"
-      show_full: "Mostrar la publicación completa"
       show_hidden: "Ver contenido ignorado."
       deleted_by_author_simple: "(publicación eliminada por su autor/a)"
       collapse: "contraer"
@@ -6358,6 +6359,11 @@ es:
             table:
               searches: "Búsquedas"
               status: "Estado"
+          system:
+            title: "Sistema"
+            status: "Estado"
+            discourse_updated: "Última actualización de Discourse"
+            dashboard_updated: "Última actualización del panel de control"
         reports_section:
           header_action: "Gestionar"
           no_data: "No hay datos que mostrar"

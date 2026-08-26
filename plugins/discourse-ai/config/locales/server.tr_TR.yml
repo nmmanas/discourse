@@ -359,7 +359,6 @@ tr_TR:
       chat_tool_approval:
         unexpected_error: "beklenmedik bir hata oluştu"
       agents:
-        default_llm_required: "Sohbeti etkinleştirmeden önce varsayılan LLM modeli gereklidir"
         cannot_delete_system_agent: "Sistem aracıları silinemez; bunun yerine lütfen devre dışı bırakın"
         cannot_edit_system_agent: "Sistem öğelerinin yalnızca adı değiştirilebilir; araçları veya sistem komut satırını düzenleyemezsiniz; bunun yerine bunları devre dışı bırakıp bir kopyasını oluşturabilirsiniz"
         cannot_have_duplicate_tools: "Eş kopya araçlara sahip olunamaz"
@@ -898,7 +897,6 @@ tr_TR:
       no_user_for_agent: Belirtilen ajanın ilişkili bir kullanıcısı yok.
       no_user_specified: Kullanıcı adı veya user_unique_id parametresi gerekli, lütfen belirtin.
       user_not_found: Belirtilen kullanıcı mevcut değil. Kullanıcı adı parametresini kontrol edin.
-      no_default_llm: Ajanın bir default_llm tanımı olması gerekir.
       user_not_allowed: Kullanıcının konuya katılmasına izin verilmiyor.
       invalid_stream_resume_token: resume_token geçersiz veya süresi dolmuş.
       no_tool_results_specified: Bir akışı yeniden başlatırken tool_results parametresi gereklidir.

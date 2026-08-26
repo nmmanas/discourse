@@ -497,7 +497,6 @@ zh_CN:
       dismiss: "取消设置"
       select_theme:
         title: "自定义您的网站"
-        description: "选择颜色、字体和首页。"
         action: "查看选项"
         completed: "更改选项"
         show_light_screenshot: "显示浅色截图"
@@ -533,7 +532,6 @@ zh_CN:
             body: "与社区分享你最喜爱的食物！我先说：我喜欢披萨，尤其是加了奶酪和意大利辣香肠的披萨。"
     design_wizard:
       title: "自定义您的网站"
-      subtitle: "选择颜色、字体和首页。"
       step_label: "转到步骤 %{index}"
       save: "保存并完成"
       back: "返回"
@@ -543,6 +541,8 @@ zh_CN:
         colors: "默认颜色"
         fonts: "字体"
         homepage: "首页"
+        welcome_banner: "欢迎横幅"
+        search: "搜索"
       theme:
         selected: "所选"
         custom_theme_notice: "您的网站当前使用 %{name} 作为其默认主题。请选择以下主题进行预览。保存后将替换您当前的主题。"
@@ -4365,7 +4365,6 @@ zh_CN:
       reply_as_new_private_message: "作为新消息回复给相同的收件人"
       continue_discussion: "从%{postLink}继续讨论："
       follow_quote: "转到引用的帖子"
-      show_full: "显示完整帖子"
       show_hidden: "查看已忽略的内容。"
       deleted_by_author_simple: "（帖子已被作者删除）"
       collapse: "收起"
@@ -6765,6 +6764,9 @@ zh_CN:
                 no_match_tooltip: "点击率 (CTR) 为 0% 的搜索词。"
                 poor_match: "匹配不佳"
                 poor_match_tooltip: "点击率 (CTR) 在 1-20% 之间的搜索词。"
+          system:
+            title: "系统"
+            status: "状态"
         reports_section:
           header_action: "管理"
           description: "固定标准报告或数据浏览器查询，以跟踪对您的社区至关重要的内容。"

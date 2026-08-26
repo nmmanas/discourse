@@ -644,8 +644,6 @@ de:
         successful: "Erfolgreich"
         failed: "Fehlgeschlagen"
         unknown: "Unbekannt"
-        topic_id: "Themen-ID"
-        post_id: "Beitrags-ID"
         time: "Zeit"
         when: "Wann"
         outcome: "Ergebnis"
@@ -661,9 +659,7 @@ de:
         duration: "Dauer"
         cost: "Kosten"
         actions: "Aktionen"
-        filters:
-          title: "Filter"
-          period: "Zeitraum"
+        view_details: "Details"
         periods:
           hour: "Letzte Stunde"
           day: "Letzte 24 Stunden"
@@ -730,7 +726,6 @@ de:
         create_user: Benutzer erstellen
         create_user_help: Du kannst diesem Agenten optional einen Benutzer zuordnen. Wenn du das tust, wird die KI diesen Nutzer verwenden, um auf Anfragen zu antworten.
         default_llm: Standard-Sprachmodell
-        default_llm_help: Das Standard-Sprachmodell, das für diesen Agenten verwendet werden soll. Erforderlich, wenn du den Agenten in öffentlichen Beiträgen erwähnen möchtest.
         system_prompt: System-Eingabeaufforderung
         forced_tool_strategy: Erzwungene Tool-Strategie
         allow_chat_direct_messages: "Chat-Direktnachrichten zulassen"

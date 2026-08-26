@@ -462,7 +462,6 @@ pl_PL:
         failed: "Nie udało się wykonać tej czynności: %{error}"
         unexpected_error: "wystąpił nieoczekiwany błąd"
       agents:
-        default_llm_required: "Przed włączeniem czatu wymagany jest domyślny model LLM"
         bot_user_unsupported: "Ten agent jest używany wewnętrznie przez funkcję i nie może mieć użytkownika bota"
         cannot_delete_system_agent: "Nie można usunąć agentów systemowych, zamiast tego należy je wyłączyć"
         cannot_edit_system_agent: "Można zmienić tylko nazwy agentów systemowych, nie można edytować narzędzi ani komunikatów systemowych, zamiast tego należy je wyłączyć i utworzyć kopię"
@@ -1160,7 +1159,6 @@ pl_PL:
       no_user_specified: Wymagana jest nazwa użytkownika lub parametr user_unique_id, proszę go podać.
       user_not_found: Podany użytkownik nie istnieje. Sprawdź parametr nazwy użytkownika.
       agent_disabled: "Określony agent jest wyłączony. Sprawdź parametry agent_name lub agent_id (starsze: persona_name lub persona_id)."
-      no_default_llm: Agent musi mieć zdefiniowany parametr default_llm.
       user_not_allowed: Użytkownik nie ma prawa brać udziału w dyskusji na ten temat.
       invalid_stream_resume_token: Token resume_token jest nieprawidłowy lub wygasł.
       no_tool_results_specified: Parametr tool_results jest wymagany przy wznawianiu strumienia.

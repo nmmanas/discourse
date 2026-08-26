@@ -280,6 +280,7 @@ id:
       back: "Kembali"
       sections:
         theme: "Tema"
+        search: "Cari"
       theme:
         selected: "Dipilih"
       homepage:
@@ -2560,6 +2561,9 @@ id:
             title: "Cari"
             table:
               status: "Status"
+          system:
+            title: "Sistem"
+            status: "Status"
         reports_section:
           header_action: "Mengelola"
           modal:

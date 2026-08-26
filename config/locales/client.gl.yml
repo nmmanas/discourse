@@ -275,6 +275,7 @@ gl:
         theme: "Tema"
         fonts: "Tipos de letra"
         homepage: "Páxina de inicio"
+        search: "Buscar"
       colors:
         light: "Claro"
         dark: "Escuro"
@@ -2605,7 +2606,6 @@ gl:
       reply_as_new_private_message: "Responderlles como nova mensaxe aos mesmos destinatarios"
       continue_discussion: "Continuar a discusión de %{postLink}:"
       follow_quote: "ir á publicación citada"
-      show_full: "Amosar a publicación completa"
       show_hidden: "Ver o contido ignorado."
       collapse: "reducir"
       expand_collapse: "ampliar/reducir"
@@ -3715,6 +3715,11 @@ gl:
             table:
               searches: "Buscas"
               status: "Estado"
+          system:
+            title: "Sistema"
+            status: "Estado"
+            discourse_updated: "Actualización de Discourse"
+            dashboard_updated: "Actualización do panel"
         reports_section:
           header_action: "Xestionar"
           no_data: "Non hai datos que amosar"

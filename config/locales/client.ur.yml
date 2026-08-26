@@ -541,6 +541,7 @@ ur:
         theme: "تھیم"
         fonts: "فونٹس"
         homepage: "ہَوم پَیج"
+        search: "تلاش"
       theme:
         selected: "منتخب"
       colors:
@@ -4340,7 +4341,6 @@ ur:
       reply_as_new_private_message: "اُنہی وصول کنندگان کو نئے پیغام کے طور پر جواب دیں"
       continue_discussion: "%{postLink} سے بحث جاری:"
       follow_quote: "اقتباس کی گئی پوسٹ پر جائیں"
-      show_full: "مکمل پوسٹ دکھائیں"
       show_hidden: "نظر انداز کردہ مواد دکھایں۔"
       deleted_by_author_simple: "(پوسٹ مصنف نے مٹایا ہے)"
       collapse: "بند کریں"
@@ -6384,6 +6384,11 @@ ur:
               badge:
                 no_match: "مماثلت نہیں"
                 poor_match: "ناقص مماثلت"
+          system:
+            title: "سِسٹَم"
+            status: "حیثیت"
+            discourse_updated: "Discourse اَپ ڈیٹ کیا گیا"
+            dashboard_updated: "ڈیش بورڈ کو اپ ڈیٹ کیا گیا"
         reports_section:
           header_action: "منتظمی"
           description: "اپنے فورم کے لیے اہم چیزوں پر نظر رکھنے کے لیے رپورٹس یا ڈیٹا ایکسپلورر کو پن کریں۔"

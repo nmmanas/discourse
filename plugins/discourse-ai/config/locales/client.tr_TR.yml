@@ -547,8 +547,6 @@ tr_TR:
         successful: "Başarılı"
         failed: "Başarısız"
         unknown: "Bilinmeyen"
-        topic_id: "Konu kimliği"
-        post_id: "Gönderi kimliği"
         time: "Saat"
         when: "Ne zaman"
         outcome: "Sonuç"
@@ -564,9 +562,7 @@ tr_TR:
         duration: "Süre"
         cost: "Maliyet"
         actions: "Eylemler"
-        filters:
-          title: "Filtreler"
-          period: "Zaman aralığı"
+        view_details: "Detaylar"
         periods:
           hour: "Son bir saat"
           day: "Son 24 saat"
@@ -627,7 +623,6 @@ tr_TR:
         create_user: Kullanıcı oluştur
         create_user_help: İsterseniz bu ajana bir kullanıcı atayabilirsiniz. Bunu yaparsanız, yapay zeka taleplere yanıt vermek için bu kullanıcıyı kullanacaktır.
         default_llm: Varsayılan dil modeli
-        default_llm_help: Bu ajan için kullanılacak varsayılan dil modeli. Ajanı herkese açık paylaşımlarda belirtmek istiyorsanız bu bilgi zorunludur.
         system_prompt: Sistem istemi
         forced_tool_strategy: Zorlanmış araç stratejisi
         allow_chat_direct_messages: "Doğrudan sohbet mesajlarına izin ver"

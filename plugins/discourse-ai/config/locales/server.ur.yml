@@ -30,8 +30,6 @@ ur:
     ai_bot:
       read_post:
         unknown_post: "دھاگہ"
-      agents:
-        default_llm_required: "چیٹ کو فعال کرنے سے پہلے ڈیفالٹ LLM ماڈل درکار ہے۔"
       tool_options:
         update_artifact:
           editor_llm:

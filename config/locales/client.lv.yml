@@ -282,6 +282,7 @@ lv:
       next: "Nākamais"
       sections:
         theme: "Tēma"
+        search: "Meklēt"
       homepage:
         topics: "Tēmas"
         categories: "Sadaļas"
@@ -2278,7 +2279,6 @@ lv:
       reply_as_new_private_message: "Atbildēt jaunā vēstulē tiem pašiem adresātiem"
       continue_discussion: "Turpinot diskusiju no %{postLink}:"
       follow_quote: "doties uz citēto ierakstu"
-      show_full: "Parādīt visu ierakstu"
       collapse: "sakļaut"
       expand_collapse: "paplašināt/minimizēt"
       gap:
@@ -3128,6 +3128,9 @@ lv:
             title: "Meklēt"
             table:
               status: "Statuss"
+          system:
+            title: "Sistēma"
+            status: "Statuss"
         reports_section:
           header_action: "Pārvaldīt"
           modal:

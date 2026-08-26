@@ -359,7 +359,6 @@ es:
       chat_tool_approval:
         unexpected_error: "se ha producido un error inesperado"
       agents:
-        default_llm_required: "Se requiere el modelo LLM predeterminado antes de activar el Chat"
         cannot_delete_system_agent: "Los agentes del sistema no se pueden eliminar, desactívalos en su lugar"
         cannot_edit_system_agent: "Los agentes del sistema solo se pueden renombrar, no puedes editar las herramientas ni el prompt del sistema, en su lugar deshabilita y haz una copia"
         cannot_have_duplicate_tools: "No se pueden tener herramientas duplicadas"
@@ -898,7 +897,6 @@ es:
       no_user_for_agent: El agente especificado no tiene ningún usuario asociado.
       no_user_specified: El nombre de usuario o user_unique_id es obligatorio, por favor, especifícalo.
       user_not_found: El usuario especificado no existe. Comprueba el parámetro username.
-      no_default_llm: El agente debe tener un default_llm definido.
       user_not_allowed: El usuario no está autorizado a participar en el tema.
       invalid_stream_resume_token: El resume_token no es válido o ha caducado.
       no_tool_results_specified: El parámetro tool_results es necesario al reanudar una transmisión.

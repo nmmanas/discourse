@@ -479,6 +479,8 @@ hr:
         theme: "Tema"
         fonts: "Fontovi"
         homepage: "Početna stranica"
+        welcome_banner: "Banner dobrodošlice"
+        search: "Pretraživanje"
       theme:
         selected: "Odabrano"
       colors:
@@ -4032,7 +4034,6 @@ hr:
       reply_as_new_private_message: "Odgovorite novom porukom istim primateljima."
       continue_discussion: "Nastavak rasprave iz %{postLink}:"
       follow_quote: "idi na citiranu objavu"
-      show_full: "Prikaži cijelu objavu"
       show_hidden: "Pogledajte zanemareni sadržaj."
       deleted_by_author_simple: "(post izbrisao autor)"
       collapse: "sakrij"
@@ -5921,6 +5922,11 @@ hr:
             table:
               searches: "Pretraživanja"
               status: "Statust"
+          system:
+            title: "Sistem"
+            status: "Statust"
+            discourse_updated: "Ažuriran Discourse"
+            dashboard_updated: "Nadzorna ploča ažurirana"
         reports_section:
           header_action: "Upravljanje"
           no_data: "Nema podataka za prikaz"

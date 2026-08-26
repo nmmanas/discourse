@@ -622,8 +622,6 @@ zh_CN:
         all_features: "所有功能"
         successful: "成功"
         failed: "失败"
-        topic_id: "话题 ID"
-        post_id: "帖子 ID"
         time: "时间"
         when: "时间"
         outcome: "成果"
@@ -639,9 +637,7 @@ zh_CN:
         duration: "持续时间"
         cost: "成本"
         actions: "操作"
-        filters:
-          title: "筛选器"
-          period: "时间段"
+        view_details: "详细信息"
         periods:
           day: "过去 24 小时"
           week: "过去 7 天"
@@ -703,7 +699,6 @@ zh_CN:
         create_user: 创建用户
         create_user_help: 您可以选择为此智能体附加一个用户。如果这样做，AI 将使用此用户来回复请求。
         default_llm: 默认语言模型
-        default_llm_help: 用于此智能体的默认语言模型。如果您希望在公开帖子中提及该智能体，则为必选项。
         system_prompt: 系统提示
         forced_tool_strategy: 强制工具策略
         allow_chat_direct_messages: "允许聊天直接消息"

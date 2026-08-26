@@ -359,7 +359,6 @@ nl:
       chat_tool_approval:
         unexpected_error: "er is een onverwachte fout opgetreden"
       agents:
-        default_llm_required: "Standaard LLM-model is vereist voordat Chat wordt ingeschakeld"
         cannot_delete_system_agent: "Systeemagenten kunnen niet worden verwijderd. Schakel deze in plaats daarvan uit."
         cannot_edit_system_agent: "Systeemagenten kunnen alleen worden hernoemd. Je kunt tools of systeemprompts niet bewerken. Je kunt ze wel uitschakelen en een kopie maken."
         cannot_have_duplicate_tools: "Mag geen dubbele tools hebben"
@@ -898,7 +897,6 @@ nl:
       no_user_for_agent: Er is geen gebruiker gekoppeld aan de opgegeven agent.
       no_user_specified: De gebruikersnaam of de parameter user_unique_id is vereist. Geef deze op.
       user_not_found: De opgegeven gebruiker bestaat niet. Controleer de gebruikersnaamparameter.
-      no_default_llm: Er moet een default_llm zijn gedefinieerd voor de agent.
       user_not_allowed: De gebruiker mag niet deelnemen aan het topic.
       invalid_stream_resume_token: Het resume_token is ongeldig of verlopen.
       no_tool_results_specified: De parameter tool_results is vereist bij het hervatten van een stream.

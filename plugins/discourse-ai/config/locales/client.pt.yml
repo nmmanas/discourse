@@ -211,8 +211,6 @@ pt:
         successful: "Sucesso"
         failed: "Falhado"
         unknown: "Desconhecido"
-        topic_id: "Id. do Tópico"
-        post_id: "Id. da Publicação"
         time: "Hora"
         when: "Quando"
         feature: "Funcionalidade"
@@ -226,8 +224,7 @@ pt:
         post_short: "Publicação %{id}"
         duration: "Duração"
         actions: "Ações"
-        filters:
-          title: "Filtros"
+        view_details: "Detalhes"
         periods:
           day: "Últimas 24 horas"
           week: "Últimos 7 Dias"

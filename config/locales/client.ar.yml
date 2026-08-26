@@ -688,6 +688,8 @@ ar:
         theme: "السمة"
         fonts: "الخطوط"
         homepage: "الصفحة الرئيسية"
+        welcome_banner: "بانر الترحيب"
+        search: "البحث"
       theme:
         selected: "محدَّدة"
       colors:
@@ -5469,7 +5471,6 @@ ar:
       reply_as_new_private_message: "الرد في رسالة جديدة إلى المستلمين أنفسهم"
       continue_discussion: "متابعة المناقشة من %{postLink}:"
       follow_quote: "انتقل إلى المنشور الذي تم اقتباسه"
-      show_full: "عرض المنشور الكامل"
       show_hidden: "عرض المحتوى الذي تم تجاهله"
       deleted_by_author_simple: "(تم حذف المنشور بواسطة الكاتب)"
       collapse: "طي"
@@ -8199,6 +8200,11 @@ ar:
                 no_match_tooltip: "مصطلحات البحث ذات معدَّل نقر (CTR) 0%."
                 poor_match: "تطابق ضعيف"
                 poor_match_tooltip: "مصطلحات البحث ذات معدَّل نقر (CTR) بين 1-20%."
+          system:
+            title: "النظام"
+            status: "الحالة"
+            discourse_updated: "تحديث Discourse"
+            dashboard_updated: "تم تحديث لوحة المعلومات"
         reports_section:
           header_action: "إدارة"
           description: "قم بتثبيت التقارير القياسية أو استعلامات مستكشف البيانات لتتبُّع ما يهم مجتمعك."

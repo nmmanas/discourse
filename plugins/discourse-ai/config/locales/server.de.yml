@@ -415,7 +415,6 @@ de:
         failed: "Aktion konnte nicht abgeschlossen werden: %{error}"
         unexpected_error: "ein unerwarteter Fehler ist aufgetreten"
       agents:
-        default_llm_required: "Standard-LLM-Modell ist erforderlich, bevor der Chat aktiviert werden kann"
         cannot_delete_system_agent: "System-Agenten können nicht gelöscht werden, bitte deaktiviere ihn stattdessen"
         cannot_edit_system_agent: "System-Agenten können nur umbenannt werden. Du darfst keine Tools oder die System-Eingabeaufforderung bearbeiten, sondern musst ihn deaktivieren und eine Kopie erstellen"
         cannot_have_duplicate_tools: "Es kann keine doppelten Werkzeuge geben"
@@ -1039,7 +1038,6 @@ de:
       no_user_specified: Der Benutzername oder der Parameter user_unique_id ist erforderlich. Bitte gib ihn an.
       user_not_found: Der angegebene Benutzer existiert nicht. Überprüfe den Parameter username.
       agent_disabled: "Der angegebene Agent ist deaktiviert. Überprüfe die Parameter „agent_name“ oder „agent_id“ (früher: „persona_name“ oder „persona_id“)."
-      no_default_llm: Der Agent muss ein default_llm definiert haben.
       user_not_allowed: Der Benutzer darf nicht am Thema teilnehmen.
       invalid_stream_resume_token: Der resume_token ist ungültig oder abgelaufen.
       no_tool_results_specified: Der Parameter tool_results ist beim Fortsetzen eines Streams erforderlich.

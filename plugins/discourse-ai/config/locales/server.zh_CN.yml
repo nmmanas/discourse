@@ -416,7 +416,6 @@ zh_CN:
         failed: "无法完成该操作：%{error}"
         unexpected_error: "发生意外错误"
       agents:
-        default_llm_required: "启用聊天之前需要默认的 LLM 模型"
         cannot_delete_system_agent: "系统智能体无法删除，请改为将其禁用。"
         cannot_edit_system_agent: "系统智能体只能重命名，无法编辑工具或系统提示，只能禁用并复制。"
         cannot_have_duplicate_tools: "不能有重复的工具"
@@ -1037,7 +1036,6 @@ zh_CN:
       no_user_specified: username 或 user_unique_id 参数为必选项，请指定。
       user_not_found: 指定的用户不存在。请检查 username 参数。
       agent_disabled: "指定的智能体已被禁用。请检查 agent_name 或 agent_id 参数（旧版：agent_name 或 agent_id）。"
-      no_default_llm: 智能体必须定义 default_llm。
       user_not_allowed: 该用户无权参与该话题。
       invalid_stream_resume_token: resume_token 无效或已过期。
       no_tool_results_specified: 恢复数据流时需要使用 tool_results 参数。

@@ -556,6 +556,8 @@ fr:
         theme: "Thème"
         fonts: "Polices"
         homepage: "Page d'accueil"
+        welcome_banner: "Bannière de bienvenue"
+        search: "Recherche"
       theme:
         selected: "Sélectionné"
       colors:
@@ -4553,7 +4555,6 @@ fr:
       reply_as_new_private_message: "Répondre par un nouveau message direct adressé aux mêmes destinataires"
       continue_discussion: "Suite du sujet %{postLink} :"
       follow_quote: "accéder au message cité"
-      show_full: "Afficher le message complet"
       show_hidden: "Afficher le contenu ignoré."
       deleted_by_author_simple: "(message supprimé par son auteur)"
       collapse: "réduire"
@@ -6959,6 +6960,11 @@ fr:
                 no_match_tooltip: "Termes de recherche avec un taux de clic (CTR) de 0 %."
                 poor_match: "Mauvaise correspondance"
                 poor_match_tooltip: "Termes de recherche avec un taux de clic (CTR) compris entre 1 et 20 %."
+          system:
+            title: "Système"
+            status: "Statut"
+            discourse_updated: "Dernière mise à jour de Discourse "
+            dashboard_updated: "Dernière actualisation du tableau de bord "
         reports_section:
           header_action: "Gérer"
           description: "Épinglez des rapports standard ou des requêtes Data Explorer pour suivre ce qui compte pour votre communauté."

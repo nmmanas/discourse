@@ -332,6 +332,7 @@ sv:
         theme: "Tema"
         fonts: "Typsnitt"
         homepage: "Hemsida"
+        search: "Sök"
       theme:
         selected: "Markerat"
       colors:
@@ -3247,7 +3248,6 @@ sv:
       reply_as_new_private_message: "Svara som nytt meddelande till samma mottagare"
       continue_discussion: "Fortsätter diskussionen från %{postLink}:"
       follow_quote: "gå till det citerade inlägget"
-      show_full: "Visa hela inlägget"
       show_hidden: "Visa ignorerat innehåll"
       deleted_by_author_simple: "(inlägg raderat av författaren)"
       collapse: "förminska"
@@ -4680,6 +4680,11 @@ sv:
             table:
               searches: "Sökningar"
               status: "Status"
+          system:
+            title: "System"
+            status: "Status"
+            discourse_updated: "Discourse uppdaterad"
+            dashboard_updated: "Översiktspanelen uppdaterad"
         reports_section:
           header_action: "Hantera"
           no_data: "Ingen data att visa"

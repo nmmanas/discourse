@@ -547,8 +547,6 @@ nl:
         successful: "Gelukt"
         failed: "Mislukt"
         unknown: "Onbekend"
-        topic_id: "Topic-ID"
-        post_id: "Bericht-ID"
         time: "Tijd"
         when: "Wanneer"
         outcome: "Resultaat"
@@ -564,9 +562,7 @@ nl:
         duration: "Duur"
         cost: "Kosten"
         actions: "Acties"
-        filters:
-          title: "Filters"
-          period: "Tijdsperiode"
+        view_details: "Details"
         periods:
           hour: "Afgelopen uur"
           day: "Afgelopen 24 uur"
@@ -627,7 +623,6 @@ nl:
         create_user: Gebruiker maken
         create_user_help: Je kunt optioneel een gebruiker aan deze agent koppelen. Als je dat doet, gebruikt de AI deze gebruiker om op verzoeken te antwoorden.
         default_llm: Standaard taalmodel
-        default_llm_help: Het te gebruiken standaard taalmodel voor deze agent. Vereist als je de agent wilt vermelden in openbare berichten.
         system_prompt: Systeemprompt
         forced_tool_strategy: Gedwongen toolstrategie
         allow_chat_direct_messages: "Directe chatberichten toestaan"

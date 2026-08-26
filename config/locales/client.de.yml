@@ -556,6 +556,8 @@ de:
         theme: "Theme"
         fonts: "Schriftarten"
         homepage: "Homepage"
+        welcome_banner: "Willkommensbanner"
+        search: "Suche"
       theme:
         selected: "Ausgewählt"
       colors:
@@ -4554,7 +4556,6 @@ de:
       reply_as_new_private_message: "Antworte als neue Nachricht an die gleichen Empfänger"
       continue_discussion: "Fortsetzung der Diskussion von %{postLink}:"
       follow_quote: "springe zum zitierten Beitrag"
-      show_full: "Zeige ganzen Beitrag"
       show_hidden: "Ignorierte Inhalte anzeigen."
       deleted_by_author_simple: "(Beitrag vom Verfasser gelöscht)"
       collapse: "zuklappen"
@@ -6960,6 +6961,11 @@ de:
                 no_match_tooltip: "Suchbegriffe mit einer Klickrate (CTR) von 0 %."
                 poor_match: "Schlechte Treffer"
                 poor_match_tooltip: "Suchbegriffe mit einer Klickrate (CTR) zwischen 1 und 20 %."
+          system:
+            title: "System"
+            status: "Status"
+            discourse_updated: "Discourse aktualisiert"
+            dashboard_updated: "Dashboard aktualisiert"
         reports_section:
           header_action: "Verwalten"
           description: "Hefte Standardberichte oder Daten-Explorer-Abfragen an, um zu verfolgen, was für deine Community wichtig ist."

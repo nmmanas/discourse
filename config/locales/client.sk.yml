@@ -403,6 +403,7 @@ sk:
       sections:
         theme: "Téma"
         fonts: "Fonty"
+        search: "Hľadať"
       theme:
         selected: "Vybrané"
       colors:
@@ -4107,7 +4108,6 @@ sk:
       reply_as_new_private_message: "Odpovedzte ako novú správu tým istým príjemcom"
       continue_discussion: "Pokračovanie diskusie z %{postLink}:"
       follow_quote: "prejsť na citovaný príspevok"
-      show_full: "Zobraziť celý príspevok"
       show_hidden: "Zobraziť ignorovaný obsah."
       deleted_by_author_simple: "(príspevok vymazaný autorom)"
       collapse: "zbaliť"
@@ -6139,6 +6139,11 @@ sk:
             table:
               searches: "Vyhľadávania"
               status: "Stav"
+          system:
+            title: "Systém"
+            status: "Stav"
+            discourse_updated: "Discourse bol aktualizovaný"
+            dashboard_updated: "Informačný panel bol aktualizovaný"
         reports_section:
           header_action: "Spravovať"
           no_data: "Žiadne údaje na zobrazenie"

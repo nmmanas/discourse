@@ -320,6 +320,7 @@ sq:
       next: "Vazhdo përpara"
       sections:
         theme: "Tema"
+        search: "Kërko"
       homepage:
         topics: "Topics"
         categories: "Categories"
@@ -3417,7 +3418,6 @@ sq:
       reply_as_new_topic: "Përgjigju në një temë të re të ndërlidhur"
       continue_discussion: "Vazhdim i diskutimit nga tema %{postLink}:"
       follow_quote: "shko tek tema e cituar"
-      show_full: "Shfaq postimin e plotë"
       expand_collapse: "zgjero/shkurto"
       gap:
         one: "shiko %{count} përgjigje të fshehur"
@@ -4228,6 +4228,9 @@ sq:
             title: "Kërko"
             table:
               status: "Status"
+          system:
+            title: "Sistem"
+            status: "Status"
         reports_section:
           header_action: "Menaxhoni"
           modal:

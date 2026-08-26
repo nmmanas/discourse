@@ -508,6 +508,8 @@ hu:
         theme: "Téma"
         fonts: "Betűkészletek"
         homepage: "Főoldal"
+        welcome_banner: "Üdvözlő banner"
+        search: "Keresés"
       theme:
         selected: "Kiválasztott"
       colors:
@@ -4101,7 +4103,6 @@ hu:
       reply_as_new_private_message: "Válasz új üzenetként ugyanazoknak a címzetteknek"
       continue_discussion: "A beszélgetés folytatása a(z) %{postLink} oldalról:"
       follow_quote: "ugrás az idézett bejegyzéshez"
-      show_full: "Teljes bejegyzés megtekintése"
       show_hidden: "Letiltott tartalom megtekintése"
       deleted_by_author_simple: "(szerző által törölve)"
       collapse: "összecsukás"
@@ -6237,6 +6238,11 @@ hu:
             table:
               searches: "Keresések"
               status: "Állapot"
+          system:
+            title: "Rendszer"
+            status: "Állapot"
+            discourse_updated: "Discourse frissítve"
+            dashboard_updated: "Az irányítópult frissítve"
         reports_section:
           header_action: "Kezelés"
           no_data: "Nincs megjeleníthető adat"

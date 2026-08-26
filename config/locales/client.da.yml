@@ -435,6 +435,7 @@ da:
         theme: "Tema"
         fonts: "Skrifttyper"
         homepage: "Hjemmeside"
+        search: "Søg"
       theme:
         selected: "Valgt"
       colors:
@@ -3310,7 +3311,6 @@ da:
       reply_as_new_private_message: "Svar med ny besked til de samme modtagere"
       continue_discussion: "Fortsætter debatten fra %{postLink}:"
       follow_quote: "gå til det citerede indlæg"
-      show_full: "Vis hele emnet"
       show_hidden: "Vis ignoreret indhold."
       deleted_by_author_simple: "(indlæg slettet af forfatteren)"
       collapse: "fold sammen"
@@ -4733,6 +4733,11 @@ da:
             table:
               searches: "søgninger"
               status: "Status"
+          system:
+            title: "System"
+            status: "Status"
+            discourse_updated: "Discourse opdateret"
+            dashboard_updated: "instrumentbræt opdateret"
         reports_section:
           header_action: "Administrér"
           no_data: "Ingen data at vise"

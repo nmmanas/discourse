@@ -293,7 +293,6 @@ ja:
       read_post:
         unknown_post: "投稿"
       agents:
-        default_llm_required: "チャットを有効にする前に、デフォルトの LLM モデルが必要です"
         cannot_have_duplicate_tools: "重複するツールは使用できません"
         github_helper:
           name: "GitHub ヘルパー"

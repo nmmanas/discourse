@@ -247,7 +247,6 @@ fi:
       read_post:
         unknown_post: "viesti"
       agents:
-        default_llm_required: "Oletus-LLM-malli vaaditaan ennen chatin käyttöönottoa"
         cannot_have_duplicate_tools: "Ei voi sisältää päällekkäisiä työkaluja"
         github_helper:
           name: "GitHub-apulainen"

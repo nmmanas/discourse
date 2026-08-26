@@ -290,6 +290,7 @@ bs_BA:
       next: "Iduće"
       sections:
         theme: "Izgled"
+        search: "Pretraži"
       homepage:
         topics: "Topics"
         categories: "Kategorije"
@@ -2398,7 +2399,6 @@ bs_BA:
       reply_as_new_private_message: "Odgovori kao nova poruka istim primaocima"
       continue_discussion: "Nastavak diskusije od teme %{postLink}:"
       follow_quote: "idi na citiran post"
-      show_full: "Prikaži cijelu objavu"
       show_hidden: "Prikaz zanemarenog sadržaja."
       collapse: "spusti"
       expand_collapse: "digni/spusti"
@@ -3437,6 +3437,11 @@ bs_BA:
             table:
               searches: "Pretraživanja"
               status: "Status"
+          system:
+            title: "System"
+            status: "Status"
+            discourse_updated: "Diskurs ažuriran"
+            dashboard_updated: "Nadzorna ploča je ažurirana"
         reports_section:
           header_action: "Uredi"
           no_data: "Nema podataka za prikaz"

@@ -524,6 +524,8 @@ tr_TR:
         theme: "Tema"
         fonts: "Yazı Tipleri"
         homepage: "Ana Sayfa"
+        welcome_banner: "Hoş geldiniz afişi"
+        search: "Ara"
       theme:
         selected: "Seçili"
       colors:
@@ -4274,7 +4276,6 @@ tr_TR:
       reply_as_new_private_message: "Aynı alıcılara yeni mesaj olarak yanıt ver"
       continue_discussion: "%{postLink} gönderisinden tartışılmaya devam ediliyor:"
       follow_quote: "alıntılanan gönderiye git"
-      show_full: "Gönderinin Tamamını Göster"
       show_hidden: "Yok sayılan içeriği görüntüleyin."
       deleted_by_author_simple: "(gönderi yazarı tarafından silindi)"
       collapse: "daralt"
@@ -6454,6 +6455,11 @@ tr_TR:
             table:
               searches: "Aramalar"
               status: "Durum"
+          system:
+            title: "Sistem"
+            status: "Durum"
+            discourse_updated: "Discourse güncellendi"
+            dashboard_updated: "Pano güncellendi"
         reports_section:
           header_action: "Yönet"
           no_data: "Gösterilecek veri yok"

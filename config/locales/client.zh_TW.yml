@@ -404,6 +404,7 @@ zh_TW:
       sections:
         theme: "主題"
         homepage: "主頁"
+        search: "搜索"
       theme:
         selected: "已選"
       colors:
@@ -3478,7 +3479,6 @@ zh_TW:
       reply_as_new_private_message: "回覆作為新訊息給同一收件人"
       continue_discussion: "繼續 %{postLink} 的討論:"
       follow_quote: "跳到引用的貼文"
-      show_full: "顯示所有貼文"
       show_hidden: "查看忽略內容"
       deleted_by_author_simple: "（貼文已被作者刪除）"
       collapse: "收起"
@@ -5118,6 +5118,9 @@ zh_TW:
             table:
               searches: "搜尋結果"
               status: "狀態"
+          system:
+            title: "系統"
+            status: "狀態"
         reports_section:
           header_action: "管理"
           modal:

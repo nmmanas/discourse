@@ -289,7 +289,6 @@ ru:
       read_post:
         unknown_post: "публикация"
       agents:
-        default_llm_required: "Для включения чата требуется модель LLM по умолчанию"
         cannot_have_duplicate_tools: "Не может быть дублирующихся инструментов"
         admin_dashboard_highlights:
           description: "Составляет краткий отчет, отображаемый в верхней части административной панели, с объяснением изменений и моментов, заслуживающих внимания в этот период."
@@ -758,7 +757,6 @@ ru:
       no_user_specified: Параметры user_unique_id или username обязательны, укажите нужное.
       user_not_found: Указанный пользователь не существует. Проверьте параметр username.
       agent_disabled: "Указанный агент отключен. Проверьте параметры agent_name или agent_id (устаревшие: persona_name или persona_id)."
-      no_default_llm: У агента должен быть определен параметр default_llm.
       user_not_allowed: Пользователю не разрешено участвовать в теме.
       prompt_message_length: Сообщение %{idx} превышает ограничение в 1000 символов.
       agent_already_exists: Агент с именем %{name} уже существует.

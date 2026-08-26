@@ -523,6 +523,8 @@ pt_BR:
         theme: "Tema"
         fonts: "Fontes"
         homepage: "Página Inicial"
+        welcome_banner: "Banner de boas-vindas"
+        search: "Pesquisar"
       theme:
         selected: "Selecionado(a)"
       colors:
@@ -4179,7 +4181,6 @@ pt_BR:
       reply_as_new_private_message: "Responder como nova mensagem aos mesmos destinatários"
       continue_discussion: "Continuando a discussão de %{postLink}:"
       follow_quote: "ir para a resposta citada"
-      show_full: "Exibir postagem completa"
       show_hidden: "Ver o conteúdo ignorado."
       deleted_by_author_simple: "(postagem excluída pelo(a) autor(a))"
       collapse: "recolher"
@@ -6322,6 +6323,11 @@ pt_BR:
             table:
               searches: "Pesquisas"
               status: "Status"
+          system:
+            title: "Sistema"
+            status: "Status"
+            discourse_updated: "Discourse atualizado"
+            dashboard_updated: "Painel de controle atualizado"
         reports_section:
           header_action: "Gerenciar"
           no_data: "Nenhum dado para exibir"

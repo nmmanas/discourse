@@ -247,7 +247,6 @@ it:
       read_post:
         unknown_post: "messaggio"
       agents:
-        default_llm_required: "Il modello LLM predefinito è obbligatorio prima di abilitare la chat"
         cannot_have_duplicate_tools: "Non sono ammessi strumenti duplicati"
         github_helper:
           name: "Assistente GitHub"

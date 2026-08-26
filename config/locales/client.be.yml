@@ -433,6 +433,7 @@ be:
       sections:
         theme: "Тэма"
         homepage: "Галоўная старонка"
+        search: "Пошук"
       colors:
         light: "Светлая"
         dark: "Цёмная"
@@ -2285,6 +2286,10 @@ be:
             table:
               searches: "Пошукавых запытаў"
               status: "Статус"
+          system:
+            title: "сістэма"
+            status: "Статус"
+            dashboard_updated: "Панэль кіравання абноўлена"
         reports_section:
           modal:
             apply: "Прымяніць"

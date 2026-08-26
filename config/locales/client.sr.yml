@@ -372,6 +372,8 @@ sr:
       title: "Prilagodite svoj sajt"
       back: "Nazad"
       next: "Dalje"
+      sections:
+        search: "Pretraži"
       homepage:
         topics: "Teme"
         categories: "Kategorije"
@@ -2250,7 +2252,6 @@ sr:
       reply_as_new_topic: "Odgovori u linkovanoj Temi"
       continue_discussion: "Nastavak diskusije iz %{postLink}:"
       follow_quote: "idi na citiranu poruku"
-      show_full: "Prikaži Celu Poruku"
       collapse: "spusti"
       sr_collapse_replies: "Spusti ugrađene odgovore"
       expand_collapse: "proširi/skupi"
@@ -3047,6 +3048,9 @@ sr:
             title: "Pretraži"
             table:
               status: "Status"
+          system:
+            title: "Sistem"
+            status: "Status"
         reports_section:
           header_action: "Uredi"
           modal:

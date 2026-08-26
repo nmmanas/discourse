@@ -328,6 +328,7 @@ nb_NO:
       sections:
         theme: "Drakt"
         homepage: "Hjemmeside"
+        search: "Søk"
       colors:
         light: "Lys"
         dark: "Mørk"
@@ -3416,7 +3417,6 @@ nb_NO:
       reply_as_new_private_message: "Svar som ny melding til de samme mottakerne"
       continue_discussion: "Fortsetter diskusjonen fra %{postLink}:"
       follow_quote: "gå til det siterte innlegget"
-      show_full: "Vis hele innlegget"
       show_hidden: "Vis ignorert innhold."
       deleted_by_author_simple: "(innlegg slettet av forfatter)"
       collapse: "fold sammen"
@@ -4607,6 +4607,11 @@ nb_NO:
             table:
               searches: "Søk"
               status: "Status"
+          system:
+            title: "System"
+            status: "Status"
+            discourse_updated: "Diskurs oppdatert"
+            dashboard_updated: "Dashbord oppdatert"
         reports_section:
           header_action: "Behandle"
           no_data: "Ingen data å vise"
