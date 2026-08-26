@@ -58,7 +58,9 @@ class AdminDashboardSiteTrafficExplorer
     end
 
     def timezone_is_valid
-      errors.add(:timezone, :invalid) if ActiveSupport::TimeZone[timezone].nil?
+      TZInfo::Timezone.get(timezone.to_s)
+    rescue TZInfo::InvalidTimezoneIdentifier
+      errors.add(:timezone, :invalid)
     end
 
     def normalize_filter(key, value)
