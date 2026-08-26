@@ -103,27 +103,30 @@ RSpec.describe "Admin Dashboard Redesign | Site Traffic Explorer" do
      time: Time.zone.local(2026, 5, 14, 12, 0, 0),
      timezone: "America/Los_Angeles" do
     sign_in(admin)
+    SiteSetting.site_traffic_explorer_event_limit = 2
     traffic.record_chart_text
 
-    {
-      "2026-05-01 12:00:00" => 3,
-      "2026-05-02 12:00:00" => 6,
-      "2026-05-03 12:00:00" => 4,
-    }.each do |created_at, count|
-      count.times do |index|
-        Fabricate(
-          :browser_pageview_event,
-          url: "/example-traffic-#{created_at.to_date}-#{index}",
-          session_id: "example-session-#{created_at.to_date}-#{index}",
-          source: BrowserPageviewEvent::SOURCE_BEACON,
-          created_at:,
-        )
-      end
+    [
+      ["/earlier-example-traffic", "2026-05-05 17:00:00"],
+      ["/first-retained-example-traffic", "2026-05-10 17:00:00"],
+      ["/latest-example-traffic", "2026-05-12 17:00:00"],
+    ].each do |url, created_at|
+      Fabricate(
+        :browser_pageview_event,
+        url:,
+        session_id: url.delete_prefix("/"),
+        source: BrowserPageviewEvent::SOURCE_BEACON,
+        created_at:,
+      )
     end
 
-    traffic.visit(start_date: "2026-05-01", end_date: "2026-05-03")
+    traffic.visit(start_date: "2026-05-01", end_date: "2026-05-12")
 
-    try_until_success { expect(traffic.chart_text).to include("May 1", "May 2", "May 3") }
+    expect(traffic).to have_partial_data_warning(
+      reason:
+        "Results include the most recent 2 pageviews, beginning May 10, 2026 at 10:00 AM. Earlier pageviews in the selected date range are not included.",
+    )
+    try_until_success { expect(traffic.chart_text).to include("May 10", "May 12") }
   end
 
   it "lets an admin investigate traffic with dates and filters",
