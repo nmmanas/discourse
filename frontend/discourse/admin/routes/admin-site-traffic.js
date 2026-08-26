@@ -134,6 +134,7 @@ export default class AdminSiteTrafficRoute extends DiscourseRoute {
     const requestParams = {
       start_date: moment(startDate).format("YYYY-MM-DD"),
       end_date: moment(endDate).format("YYYY-MM-DD"),
+      timezone: moment.tz.guess(),
     };
 
     for (const key of FILTER_KEYS) {

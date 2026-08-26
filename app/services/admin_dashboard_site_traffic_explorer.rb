@@ -31,6 +31,7 @@ class AdminDashboardSiteTrafficExplorer
   params do
     attribute :start_date, :date
     attribute :end_date, :date
+    attribute :timezone, :string, default: "UTC"
     attribute :traffic_type, :array
     attribute :top_url, :array
     attribute :entry_url, :array
@@ -42,6 +43,7 @@ class AdminDashboardSiteTrafficExplorer
 
     validates :start_date, :end_date, presence: true
     validate :start_date_precedes_end_date
+    validate :timezone_is_valid
 
     def filters
       FILTER_KEYS.to_h { |key| [key, normalize_filter(key, public_send(key))] }
@@ -53,6 +55,10 @@ class AdminDashboardSiteTrafficExplorer
       return if start_date.blank? || end_date.blank? || start_date <= end_date
 
       errors.add(:start_date, :invalid)
+    end
+
+    def timezone_is_valid
+      errors.add(:timezone, :invalid) if ActiveSupport::TimeZone[timezone].nil?
     end
 
     def normalize_filter(key, value)
@@ -104,7 +110,13 @@ class AdminDashboardSiteTrafficExplorer
 
   def load_traffic(params:)
     filters = params.filters
-    row = execute_query(start_date: params.start_date, end_date: params.end_date, filters:)
+    row =
+      execute_query(
+        start_date: params.start_date,
+        end_date: params.end_date,
+        timezone: params.timezone,
+        filters:,
+      )
 
     traffic = {
       partial_data:
@@ -126,26 +138,28 @@ class AdminDashboardSiteTrafficExplorer
     fail!("traffic_query_timeout")
   end
 
-  def execute_query(start_date:, end_date:, filters:)
-    parameters = query_params(start_date:, end_date:, filters:)
+  def execute_query(start_date:, end_date:, timezone:, filters:)
+    parameters = query_params(start_date:, end_date:, timezone:, filters:)
 
     ActiveRecord::Base.transaction(requires_new: true) do
       DB.exec("SET LOCAL statement_timeout = #{STATEMENT_TIMEOUT_MS}")
       DB.query_hash(
-        query(start_date: parameters[:start_date], end_date: parameters[:end_date]),
+        query(start_at: parameters[:start_at], end_at: parameters[:end_at]),
         parameters,
       ).first
     end
   end
 
-  def query_params(start_date:, end_date:, filters:)
+  def query_params(start_date:, end_date:, timezone:, filters:)
     retention_cutoff = BrowserPageviewEvent.retention_cutoff.to_date
     effective_start_date = [start_date, retention_cutoff].max
     cap = SiteSetting.site_traffic_explorer_event_limit
+    time_zone = ActiveSupport::TimeZone[timezone]
 
     {
-      start_date: effective_start_date,
-      end_date: end_date + 1.day,
+      start_at: effective_start_date.in_time_zone(time_zone).utc,
+      end_at: (end_date + 1.day).in_time_zone(time_zone).utc,
+      timezone:,
       cap: cap,
       site_host: BrowserPageviewEventUrlNormalizer.normalize_host(Discourse.current_hostname),
       top_url_filtered: filters[:top_url].present?,
@@ -197,9 +211,13 @@ class AdminDashboardSiteTrafficExplorer
     predicates.values.join("\n          AND ")
   end
 
-  def query(start_date:, end_date:)
+  def query(start_at:, end_at:)
     source_condition =
-      BrowserPageviewEvent.rollup_source_condition(table: "bpe", start_date:, end_date:)
+      BrowserPageviewEvent.rollup_source_condition(
+        table: "bpe",
+        start_date: start_at,
+        end_date: end_at,
+      )
 
     <<~SQL
       WITH population AS MATERIALIZED (
@@ -216,8 +234,8 @@ class AdminDashboardSiteTrafficExplorer
           COALESCE(bpe.browser, #{BrowserPageviewEvent::BROWSER_UNKNOWN}) AS browser,
           bpe.score
         FROM browser_pageview_events bpe
-        WHERE bpe.created_at >= :start_date
-          AND bpe.created_at < :end_date
+        WHERE bpe.created_at >= :start_at
+          AND bpe.created_at < :end_at
           AND #{source_condition}
         ORDER BY bpe.created_at DESC, bpe.id DESC
         LIMIT :cap
@@ -309,7 +327,7 @@ class AdminDashboardSiteTrafficExplorer
       ),
       series_rows AS (
         SELECT
-          created_at::date AS date,
+          (created_at AT TIME ZONE 'UTC' AT TIME ZONE :timezone)::date AS date,
           COUNT(*)::integer AS pageviews,
           COUNT(*) FILTER (
             WHERE NOT likely_crawler AND user_id IS NOT NULL
@@ -319,7 +337,7 @@ class AdminDashboardSiteTrafficExplorer
           )::integer AS anonymous_human_pageviews,
           COUNT(*) FILTER (WHERE likely_crawler)::integer AS likely_crawler_pageviews
         FROM filtered
-        GROUP BY created_at::date
+        GROUP BY date
       ),
       traffic_summary AS (
         SELECT
@@ -334,8 +352,8 @@ class AdminDashboardSiteTrafficExplorer
             AND EXISTS (
               SELECT 1
               FROM browser_pageview_events bpe
-              WHERE bpe.created_at >= :start_date
-                AND bpe.created_at < :end_date
+              WHERE bpe.created_at >= :start_at
+                AND bpe.created_at < :end_at
                 AND #{source_condition}
                 AND (bpe.created_at, bpe.id) < (
                   population_boundary.oldest_created_at,

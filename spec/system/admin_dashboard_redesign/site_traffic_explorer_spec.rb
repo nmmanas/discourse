@@ -99,17 +99,17 @@ RSpec.describe "Admin Dashboard Redesign | Site Traffic Explorer" do
     expect(traffic).to have_metric(label: "Average session duration", value: "10s")
   end
 
-  it "lets an admin read localized chart dates without shifting UTC date buckets",
-     time: Time.zone.local(2026, 5, 14, 12, 0, 0),
-     timezone: "America/Los_Angeles" do
+  it "aligns chart buckets with the warning in the browser timezone",
+     time: Time.zone.local(2026, 8, 20, 12, 0, 0),
+     timezone: "Asia/Singapore" do
     sign_in(admin)
     SiteSetting.site_traffic_explorer_event_limit = 2
     traffic.record_chart_text
 
     [
-      ["/earlier-example-traffic", "2026-05-05 17:00:00"],
-      ["/first-retained-example-traffic", "2026-05-10 17:00:00"],
-      ["/latest-example-traffic", "2026-05-12 17:00:00"],
+      ["/earlier-example-traffic", "2026-08-17 21:00:00"],
+      ["/first-retained-example-traffic", "2026-08-17 22:27:00"],
+      ["/latest-example-traffic", "2026-08-18 03:00:00"],
     ].each do |url, created_at|
       Fabricate(
         :browser_pageview_event,
@@ -120,13 +120,16 @@ RSpec.describe "Admin Dashboard Redesign | Site Traffic Explorer" do
       )
     end
 
-    traffic.visit(start_date: "2026-05-01", end_date: "2026-05-12")
+    traffic.visit(start_date: "2026-08-17", end_date: "2026-08-18")
 
     expect(traffic).to have_partial_data_warning(
       reason:
-        "Results include the most recent 2 pageviews, beginning May 10, 2026 at 10:00 AM. Earlier pageviews in the selected date range are not included.",
+        "Results include the most recent 2 pageviews, beginning Aug 18, 2026 at 6:27 AM. Earlier pageviews in the selected date range are not included.",
     )
-    try_until_success { expect(traffic.chart_text).to include("May 10", "May 12") }
+    try_until_success do
+      expect(traffic.chart_text).to include("18 Aug")
+      expect(traffic.chart_text).not_to include("17 Aug")
+    end
   end
 
   it "lets an admin investigate traffic with dates and filters",

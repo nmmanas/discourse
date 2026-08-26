@@ -1880,6 +1880,61 @@ RSpec.describe Admin::DashboardController do
       end
     end
 
+    context "when the browser timezone crosses a UTC day boundary" do
+      before do
+        sign_in(admin)
+        SiteSetting.site_traffic_explorer_event_limit = 2
+
+        [
+          ["/earlier-local-day", "2026-08-17 21:00:00"],
+          ["/first-retained-local-day", "2026-08-17 22:27:00"],
+          ["/latest-local-day", "2026-08-18 03:00:00"],
+        ].each do |url, created_at|
+          Fabricate(
+            :browser_pageview_event,
+            url:,
+            session_id: url.delete_prefix("/"),
+            source: BrowserPageviewEvent::SOURCE_BEACON,
+            created_at:,
+          )
+        end
+      end
+
+      it "returns local-day series buckets and keeps the cutoff instant in UTC" do
+        get "/admin/dashboard/site-traffic-explorer.json",
+            params: {
+              start_date: "2026-08-18",
+              end_date: "2026-08-18",
+              timezone: "Asia/Singapore",
+            }
+
+        expect(response.status).to eq(200)
+        expect(response.parsed_body.slice("partial_data", "series")).to eq(
+          "partial_data" => {
+            "reason" => "pageview_limit",
+            "pageview_limit" => 2,
+            "pageview_limit_start_at" => "2026-08-17T22:27:00Z",
+          },
+          "series" => [
+            {
+              "date" => "2026-08-18",
+              "pageviews" => 2,
+              "logged_in_human_pageviews" => 0,
+              "anonymous_human_pageviews" => 2,
+              "likely_crawler_pageviews" => 0,
+            },
+          ],
+        )
+      end
+
+      it "rejects an invalid timezone" do
+        get "/admin/dashboard/site-traffic-explorer.json",
+            params: request_params.merge(timezone: "UTC'); DROP TABLE browser_pageview_events; --")
+
+        expect(response.status).to eq(400)
+      end
+    end
+
     context "when the selected date range exceeds retention and traffic reaches the cap" do
       let(:event_attributes) { { asn: 64_496, source: BrowserPageviewEvent::SOURCE_BEACON } }
       let!(:first_retained) do

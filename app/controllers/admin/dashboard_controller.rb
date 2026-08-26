@@ -163,7 +163,7 @@ class Admin::DashboardController < Admin::StaffController
   private
 
   def traffic_params
-    permitted = params.permit(:start_date, :end_date).to_h
+    permitted = params.permit(:start_date, :end_date, :timezone).to_h
 
     AdminDashboardSiteTrafficExplorer::FILTER_KEYS.each do |key|
       value = params[key]

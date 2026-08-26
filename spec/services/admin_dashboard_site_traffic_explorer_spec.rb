@@ -5,6 +5,17 @@ RSpec.describe AdminDashboardSiteTrafficExplorer do
     it { is_expected.to validate_presence_of(:start_date) }
     it { is_expected.to validate_presence_of(:end_date) }
 
+    it "requires a valid IANA timezone" do
+      contract =
+        described_class.new(
+          start_date: Date.new(2026, 8, 18),
+          end_date: Date.new(2026, 8, 18),
+          timezone: "UTC'); DROP TABLE browser_pageview_events; --",
+        )
+
+      expect(contract).not_to be_valid
+    end
+
     it "requires the start date to precede the end date" do
       contract =
         described_class.new(start_date: Date.new(2026, 5, 13), end_date: Date.new(2026, 5, 12))
@@ -258,6 +269,49 @@ RSpec.describe AdminDashboardSiteTrafficExplorer do
         after_pageviews = described_class.call(params:).traffic.dig(:summary, "pageviews")
 
         expect([before_pageviews, after_pageviews]).to eq([11, 12])
+      end
+
+      it "uses the viewer timezone for local-day bounds and series buckets" do
+        SiteSetting.site_traffic_explorer_event_limit = 2
+        [
+          ["/earlier-local-day", "2026-08-17 21:00:00"],
+          ["/first-retained-local-day", "2026-08-17 22:27:00"],
+          ["/latest-local-day", "2026-08-18 03:00:00"],
+        ].each do |url, created_at|
+          Fabricate(
+            :browser_pageview_event,
+            url:,
+            session_id: url.delete_prefix("/"),
+            source: BrowserPageviewEvent::SOURCE_BEACON,
+            created_at:,
+          )
+        end
+
+        traffic =
+          described_class.call(
+            params: {
+              start_date: "2026-08-18",
+              end_date: "2026-08-18",
+              timezone: "Asia/Singapore",
+            },
+          ).traffic
+
+        expect(traffic.slice(:partial_data, :series)).to eq(
+          partial_data: {
+            reason: "pageview_limit",
+            pageview_limit: 2,
+            pageview_limit_start_at: "2026-08-17T22:27:00Z",
+          },
+          series: [
+            {
+              "date" => "2026-08-18",
+              "pageviews" => 2,
+              "logged_in_human_pageviews" => 0,
+              "anonymous_human_pageviews" => 2,
+              "likely_crawler_pageviews" => 0,
+            },
+          ],
+        )
       end
 
       it "does not promote a continuing session to an entry within the selected range" do
